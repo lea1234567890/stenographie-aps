@@ -1,0 +1,15 @@
+{
+  "articles_parcourues": 38,
+  "phrases_extraites": 9231,
+  "phrases_retenues": 5000,
+  "total_tokens": 77822,
+  "pct_tokens_connus": 89.28,
+  "pct_tokens_inconnus": 10.72,
+  "tokens_uniques_connus": 9669,
+  "tokens_uniques_inconnus": 4291,
+  "phrases_couverture_100pct": 1096,
+  "phrases_couverture_gte95pct": 1420,
+  "phrases_couverture_gte90pct": 2655,
+  "phrases_couverture_gte80pct": 4331,
+  "phrases_couverture_gte70pct": 4808
+}

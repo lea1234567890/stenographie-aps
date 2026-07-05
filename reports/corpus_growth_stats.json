@@ -1,0 +1,19 @@
+{
+  "version": "3c",
+  "n_articles_processed": 945,
+  "n_sentences_extracted": 155885,
+  "n_sentences_prefiltered": 33047,
+  "n_converted_before_dedup": 12001,
+  "n_pairs_final": 12001,
+  "target_pairs": 12000,
+  "target_reached": true,
+  "rejection_breakdown": {
+    "low_coverage": 28787,
+    "too_short_or_long": 94051,
+    "unresolved_token": 20886
+  },
+  "corpus_quality": {
+    "avg_fr_tokens": 11.7,
+    "avg_steno_units": 11.22
+  }
+}

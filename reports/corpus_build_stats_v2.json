@@ -1,0 +1,20 @@
+{
+  "version": "3b",
+  "n_wiki_sentences_read": 5000,
+  "n_prefiltered": 2018,
+  "n_converted_success": 719,
+  "n_rejected_total": 4281,
+  "rejection_breakdown": {
+    "low_coverage": 2345,
+    "too_short": 0,
+    "too_long": 637,
+    "noisy_structure": 0,
+    "unresolved_token": 1299,
+    "empty_after_norm": 0
+  },
+  "corpus_quality": {
+    "avg_fr_tokens": 11.58,
+    "avg_steno_units": 11.14
+  },
+  "corpus_sufficient": true
+}

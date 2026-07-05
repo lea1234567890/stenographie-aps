@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Fichier : train_valid.steno.txt",
+    "total_lines_read": 210000,
+    "valid_entries": 210000,
+    "skipped_lines": 0,
+    "unique_fr_keys": 187883,
+    "unique_steno_nfc": 103500,
+    "exact_duplicate_rows": 836,
+    "fr_with_multiple_steno": 16859,
+    "steno_with_multiple_fr": 48539
+  },
+  {
+    "label": "Fichier : test.steno.txt",
+    "total_lines_read": 14858,
+    "valid_entries": 14858,
+    "skipped_lines": 0,
+    "unique_fr_keys": 14733,
+    "unique_steno_nfc": 13626,
+    "exact_duplicate_rows": 6,
+    "fr_with_multiple_steno": 120,
+    "steno_with_multiple_fr": 1086
+  }
+]

@@ -1,0 +1,4 @@
+run_name,model_name,stage1_lexical,stage2_phrase,replay_lexical,best_valid_wer,best_valid_cer,exact_match_valid,train_time_seconds,device_used,best_checkpoint_path
+baseline_t5_small_run1,google-t5/t5-small,non,oui,non,0.5009,n/a,n/a,21056,mps,/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/t5_small_run1/best_checkpoint
+t5_small_multistage_run1,google-t5/t5-small,oui,oui,non,0.445,0.314,0.019,16768.8,mps,/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/t5_small_multistage_run1/best_checkpoint
+byt5_small_multistage_run1,google/byt5-small,oui,oui,non,0.1476,0.0482,0.296,33172.3,mps,/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/byt5_small_multistage_run1/best_checkpoint

@@ -1,0 +1,31 @@
+{
+  "n_wiki_sentences_read": 5000,
+  "n_prefiltered": 2018,
+  "n_converted_success": 297,
+  "n_rejected_total": 4703,
+  "rejection_breakdown": {
+    "low_coverage": 2345,
+    "too_short": 0,
+    "too_long": 637,
+    "noisy_structure": 0,
+    "unresolved_token": 1721,
+    "empty_after_norm": 0
+  },
+  "corpus_quality": {
+    "avg_fr_tokens": 10.2,
+    "avg_steno_units": 9.73
+  },
+  "lexicon": {
+    "total_canonical_entries": 187880,
+    "multiword_entries": 3396,
+    "singleword_entries": 184484
+  },
+  "filters": {
+    "min_coverage_ratio": 0.9,
+    "min_tokens": 5,
+    "max_tokens": 20,
+    "conversion_mode": "longest_match_left_to_right",
+    "unknown_count_allowed": 0
+  },
+  "corpus_sufficient": false
+}

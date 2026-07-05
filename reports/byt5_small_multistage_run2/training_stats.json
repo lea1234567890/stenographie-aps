@@ -1,0 +1,19 @@
+{
+  "run_name": "byt5_small_multistage_run2",
+  "model_name": "google/byt5-small",
+  "best_variant": "C2a",
+  "stage_c1_epochs": 5,
+  "stage_c1_best_wer": 0.6485,
+  "stage_c1_duration_s": 16539.8,
+  "stage_c2a_best_wer": 0.1387,
+  "stage_c2b_best_wer": 0.1642,
+  "stage_c3_best_wer": null,
+  "best_valid_wer": 0.1387,
+  "best_valid_cer": 0.0454,
+  "exact_match_rate": 0.342,
+  "device_used": "mps",
+  "best_checkpoint_path": "/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/byt5_small_multistage_run2/best_checkpoint",
+  "improvement_vs_run1": -0.0089,
+  "production_recommended": true,
+  "n_params": 299637760
+}

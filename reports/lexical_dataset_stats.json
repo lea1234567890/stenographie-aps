@@ -1,0 +1,26 @@
+{
+  "total_pairs": 187891,
+  "train_size": 169101,
+  "valid_size": 18790,
+  "valid_ratio": 0.1,
+  "random_state": 42,
+  "pair_type_counts": {
+    "single_word": 184492,
+    "multi_word": 3399
+  },
+  "length_bin_counts": {
+    "1": 184492,
+    "2": 2080,
+    "3+": 1319
+  },
+  "length_bin_train": {
+    "1": 166042,
+    "3+": 1187,
+    "2": 1872
+  },
+  "length_bin_valid": {
+    "1": 18450,
+    "2": 208,
+    "3+": 132
+  }
+}

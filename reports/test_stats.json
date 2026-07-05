@@ -1,0 +1,14 @@
+{
+  "model_name": "unknown",
+  "checkpoint_path": "/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/byt5_small_multistage_run2_final/best_checkpoint",
+  "test_file": "/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/data/splits/test_seq2seq.csv",
+  "test_size": 5000,
+  "device_used": "mps",
+  "test_wer": 0.1249,
+  "test_cer": 0.0376,
+  "exact_match_rate": 0.364,
+  "avg_prediction_length": 11.63,
+  "avg_reference_length": 11.7,
+  "evaluation_time_seconds": 3048.7,
+  "evaluation_time_human": "0h50m48s"
+}

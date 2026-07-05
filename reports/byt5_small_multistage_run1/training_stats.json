@@ -1,0 +1,20 @@
+{
+  "run_name": "byt5_small_multistage_run1",
+  "model_name": "google/byt5-small",
+  "stage1_type": "lexical",
+  "stage1_best_wer": 0.7273,
+  "stage1_epochs": 5,
+  "stage1_duration_s": 17783.0,
+  "stage2_type": "phrase",
+  "stage2_best_wer": 0.1476,
+  "stage2_epochs": 8,
+  "stage2_duration_s": 15389.3,
+  "best_valid_wer": 0.1476,
+  "best_valid_cer": 0.0482,
+  "exact_match_rate": 0.296,
+  "device_used": "mps",
+  "total_training_time_s": 33172.3,
+  "total_training_human": "9h12m52s",
+  "best_checkpoint_path": "/Users/leapercheron/Master/Semestre_2/uce application APS/projet_steno/Projet_AMS/models/byt5_small_multistage_run1/stage_b2/checkpoint-6008",
+  "n_params": 299637760
+}

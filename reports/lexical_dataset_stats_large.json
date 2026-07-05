@@ -1,0 +1,24 @@
+{
+  "mode": "large",
+  "suffix": "_large",
+  "total_available": 187891,
+  "total_sampled": 55000,
+  "train_size": 50000,
+  "valid_size": 5000,
+  "valid_ratio": 0.091,
+  "random_state": 42,
+  "pair_type_counts": {
+    "single_word": 184492,
+    "multi_word": 3399
+  },
+  "length_bin_train": {
+    "1": 49095,
+    "2": 554,
+    "3+": 351
+  },
+  "length_bin_valid": {
+    "1": 4910,
+    "3+": 35,
+    "2": 55
+  }
+}
